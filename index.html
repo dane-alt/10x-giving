@@ -127,6 +127,11 @@ textarea{min-height:150px;resize:vertical}
 #formMsg{font-family:Lato,sans-serif;font-size:16px;margin-top:16px}
 .hp{position:absolute;left:-9999px}
 
+.phoneqr{display:flex;gap:16px;align-items:center;margin-top:26px;background:rgba(255,255,255,.95);color:var(--ink);padding:12px 16px 12px 12px;border-radius:4px;max-width:380px}
+.phoneqr img{width:104px;height:104px;flex:none}
+.phoneqr b{display:block;font-family:Lato,sans-serif;font-size:15px;letter-spacing:.3px}
+.phoneqr span{font-family:Lato,sans-serif;font-size:14px;color:#444;line-height:1.4}
+@media (hover:none) and (pointer:coarse){.phoneqr{display:none}}
 footer{background:var(--ink);color:#cfd6e0;padding:46px 0;font-family:Lato,sans-serif;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 footer a{color:var(--gold-soft);text-decoration:none}
@@ -172,6 +177,7 @@ footer a{color:var(--gold-soft);text-decoration:none}
         <a class="btn ghost" href="#share">Share as a gift</a>
       </div>
       <div class="note">No email needed. It's a gift.</div>
+      <div class="phoneqr"><img src="qr-download.png" alt="QR code to download the book on your phone"><div><b>On a laptop? Get it on your phone.</b><span>Point your phone's camera here and the book downloads straight to it.</span></div></div>
     </div>
     <div class="stage" aria-label="The 10X Giving book">
       <div class="book">
@@ -254,6 +260,7 @@ footer a{color:var(--gold-soft);text-decoration:none}
         <a href="share-square.jpg" download="10X-Giving-gift.jpg">Download square image</a>
         <a href="share-wide.jpg" download="10X-Giving-gift-wide.jpg">Download wide image</a>
       </div>
+      <div class="phoneqr" style="margin-top:22px"><img src="qr-download.png" alt="QR code to download the book"><div><b>Showing someone in person?</b><span>Let them scan this, and the book is on their phone.</span></div></div>
     </div>
     <div><img class="card-img" src="share-square.jpg" alt="A free gift for anyone who wants to give more effectively. Download 10X Giving free."></div>
   </div>
