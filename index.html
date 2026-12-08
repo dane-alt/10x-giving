@@ -146,6 +146,7 @@ footer a{color:var(--gold-soft);text-decoration:none}
   .pages{height:277px;left:206px!important}
   .shadow{width:220px;margin-left:-110px}
   .qgrid,.cards{grid-template-columns:1fr}
+  #listen .wrap,#about .wrap{grid-template-columns:1fr!important}
   .row{grid-template-columns:1fr}
   section{padding:70px 0}
 }
@@ -159,6 +160,8 @@ footer a{color:var(--gold-soft);text-decoration:none}
   <ul>
     <li><a href="#book">The Book</a></li>
     <li><a href="#ways">Circle</a></li>
+    <li><a href="#listen">Listen</a></li>
+    <li><a href="#about">About</a></li>
     <li><a href="#share">Share</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -174,10 +177,12 @@ footer a{color:var(--gold-soft);text-decoration:none}
       <div class="btns">
         <a class="btn gold" href="10X-Giving.pdf" target="_blank" rel="noopener">Read free</a>
         <a class="btn ghost" href="10X-Giving.pdf" download>Download PDF</a>
+        <a class="btn ghost" href="audiobook.html">Listen</a>
         <a class="btn ghost" href="#share">Share as a gift</a>
       </div>
       <div class="note">No email needed. It's a gift.</div>
-      <div class="phoneqr"><img src="qr-download.png" alt="QR code to download the book on your phone"><div><b>On a laptop? Get it on your phone.</b><span>Point your phone's camera here and the book downloads straight to it.</span></div></div>
+      <div class="phoneqr"><img src="qr-download.png" alt="QR code: read the book on your phone"><div><b>On a laptop? Read it on your phone.</b><span>Point your phone's camera here. The book opens full screen, ready to save.</span></div></div>
+      <div class="phoneqr" style="margin-top:12px"><img src="qr-audiobook.png" alt="QR code: listen to the audiobook"><div><b>Prefer to listen?</b><span>Scan for the audiobook.</span></div></div>
     </div>
     <div class="stage" aria-label="The 10X Giving book">
       <div class="book">
@@ -237,6 +242,34 @@ footer a{color:var(--gold-soft);text-decoration:none}
       <div class="card"><div class="num">2</div><h3>Use it with AI</h3><p>Give the book to your AI assistant with your budget and programs, and ask for the ten changes that would raise your results per dollar most.</p><div class="price">Free</div></div>
       <div class="card"><div class="num">3</div><h3>Join the 10X Giving Circle</h3><p>A monthly 90-minute meeting where members present real numbers and learn from each other. Earn the 10X Giving Badge, a public sign of sustained commitment to the efficiency of your nonprofit.</p><div class="price">$150 a month · first meeting free</div><a class="btn dark" style="margin-top:14px;text-align:center" href="#contact" onclick="pick('circle')">Join the Circle</a></div>
       <div class="card"><div class="num">4</div><h3>Results-based consulting</h3><p>For nonprofits over $1 million. One year at most, paid only from the savings you confirm. No savings, no fee.</p><div class="price">Paid on results</div><a class="btn dark" style="margin-top:14px;text-align:center" href="#contact" onclick="pick('consulting')">Ask about it</a></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="listen" id="listen" style="background:var(--navy);color:#fff">
+  <div class="wrap" style="display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center">
+    <div>
+      <div class="kicker">The audiobook</div>
+      <h2>Listen on a walk, in the car, or with your board.</h2>
+      <p>The full book, read aloud and free, chapter by chapter on YouTube. Short clips from each story will follow.</p>
+      <div class="btns"><a class="btn gold" href="audiobook.html">Listen to the audiobook</a></div>
+    </div>
+    <div class="qrbox" style="margin:0"><img src="qr-audiobook.png" alt="QR code to the audiobook"><p>Scan to listen on your phone</p></div>
+  </div>
+</section>
+
+<section class="about-author" id="about">
+  <div class="wrap" style="display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start">
+    <div>
+      <div class="kicker">About the author</div>
+      <h2>Dane E. Rose</h2>
+      <p>Author of more than twenty books, including <em>Cultural Design</em>, <em>10 X Individual</em> and <em>The Path Less Traveled</em>. Founder of <a href="https://happinessdata.org" target="_blank" rel="noopener">Happiness Data</a>, a U.S.-based nonprofit that studies best practices for producing sustainable well-being and shares them freely with the world.</p>
+    </div>
+    <div>
+      <p>At an early age, I discovered the difference between normal and intelligent. It turns out that the majority is never up to date with the latest technology in either thought, well-being, or engineering. A tremendous amount of cruelty, waste, and stupidity is the result of not re-examining the status quo in all arenas. This led me to prioritize intelligent design as the most potent skill in answer to the question: “What skill, if learned well, could be most useful to humanity over the next one hundred years?”</p>
+      <p style="margin-top:16px">First as a landscape designer, then as a site-developer, and then as an author of books and protocols for conscious relationships, design has been a theme. The experience of extreme cruelty, abuse of power, and trauma led to a desire to engage more actively in the creation of a more intelligent culture, which resulted in forming several non-profits. I’ve always learned by speaking, writing, and teaching what I want to get better at, so this book began as a lighthouse to help guide my own non-profit efforts. Now I share these ideas with you, in the hope they support your own vision.</p>
+      <p style="margin-top:16px"><em>If you would like to share how these ideas have helped you clarify your mission, please write to me at <a href="mailto:dane@happinessdata.org">dane@happinessdata.org</a> or use the form below.</em></p>
     </div>
   </div>
 </section>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10X Giving — the audiobook</title>
+<meta name="description" content="Listen to 10X Giving by Dane E. Rose, free.">
+<meta property="og:title" content="10X Giving — the free audiobook">
+<meta property="og:image" content="https://10xgiving.org/share-wide.jpg">
+<link rel="icon" href="cover.jpg">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"EB Garamond",Georgia,serif;color:#fff;min-height:100vh;font-size:20px;line-height:1.6;
+  background:linear-gradient(180deg,rgba(6,18,40,.82),rgba(6,18,40,.9)),url(backdrop.jpg) center/cover fixed}
+.wrap{max-width:900px;margin:0 auto;padding:40px 24px 60px}
+a{color:#f2c96e}
+.top{display:flex;justify-content:space-between;align-items:center;font-family:Lato,sans-serif;font-size:14px;letter-spacing:2px;text-transform:uppercase}
+.top a{text-decoration:none}
+.logo{font-family:"EB Garamond",serif;font-size:26px;letter-spacing:.5px;text-transform:none;color:#fff}
+.logo span{color:#f2c96e}
+h1{font-size:clamp(44px,7vw,72px);font-weight:500;line-height:1.05;margin:48px 0 10px}
+.sub{font-style:italic;font-size:24px;margin-bottom:28px;opacity:.95}
+.player{aspect-ratio:16/9;width:100%;border-radius:6px;overflow:hidden;background:rgba(255,255,255,.08);border:1px solid rgba(242,201,110,.4);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}
+.player iframe{width:100%;height:100%;border:0}
+.soon b{display:block;font-size:30px;font-weight:500;color:#f2c96e;margin-bottom:8px}
+.soon span{font-family:Lato,sans-serif;font-size:16px;opacity:.9}
+.row{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.btn{font-family:Lato,sans-serif;font-size:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:16px 26px;border:2px solid #d9a640;border-radius:2px}
+.btn.gold{background:#d9a640;color:#0b1a2e}
+.btn.ghost{color:#fff;border-color:rgba(255,255,255,.7)}
+.note{font-family:Lato,sans-serif;font-size:14px;opacity:.85;margin-top:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a class="logo" href="./">10<span>X</span> Giving</a><a href="./#contact">Contact</a></div>
+  <h1>Listen to 10X Giving</h1>
+  <div class="sub">The full book, read aloud, free.</div>
+
+  <!-- When the YouTube audiobook is published, replace the .soon block with:
+       <iframe src="https://www.youtube.com/embed/videoseries?list=PLAYLIST_ID" allowfullscreen></iframe> -->
+  <div class="player" id="player">
+    <div class="soon"><b>The audiobook is being recorded</b><span>It will play right here, chapter by chapter, and on YouTube.<br>Until then, the book itself is free to read.</span></div>
+  </div>
+
+  <div class="row">
+    <a class="btn gold" href="10X-Giving.pdf" target="_blank" rel="noopener">Read the book free</a>
+    <a class="btn ghost" href="./#contact">Tell me when it's ready</a>
+  </div>
+  <div class="note">Leave your email in the form and tick "newsletter"; you'll hear the day the audiobook goes live.</div>
+</div>
+</body>
+</html>
