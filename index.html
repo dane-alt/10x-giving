@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10X Giving — a free book by Dane E. Rose</title>
+<meta name="description" content="10X Giving: Increasing the effect of your nonprofit giving 1,000%. A free book by Dane E. Rose for anyone who wants to give more effectively.">
+<meta name="theme-color" content="#0b2545">
+<meta property="og:type" content="book">
+<meta property="og:title" content="10X Giving — a free gift for anyone who wants to give more effectively">
+<meta property="og:description" content="Increasing the effect of your nonprofit giving 1,000%. Download the book free, no email needed.">
+<meta property="og:image" content="https://dane-alt.github.io/10x-giving/share-wide.jpg">
+<meta property="og:url" content="https://dane-alt.github.io/10x-giving/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b1a2e;--navy:#0b2545;--gold:#d9a640;--gold-soft:#f2c96e;--cream:#f4f0e6;--paper:#fbf9f3;--muted:#5b6573}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"EB Garamond",Georgia,serif;color:var(--ink);background:var(--cream);font-size:20px;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.sans{font-family:Lato,Arial,sans-serif}
+
+/* nav */
+nav{position:absolute;top:0;left:0;right:0;z-index:10}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}
+.logo{font-size:26px;font-weight:600;color:#fff;text-decoration:none;letter-spacing:.5px}
+.logo span{color:var(--gold-soft)}
+nav ul{list-style:none;display:flex;gap:28px}
+nav ul a{color:#fff;text-decoration:none;font-family:Lato,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;opacity:.9}
+nav ul a:hover{color:var(--gold-soft)}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fff;overflow:hidden;
+  background:linear-gradient(180deg,rgba(6,18,40,.78) 0%,rgba(6,18,40,.45) 45%,rgba(6,18,40,.7) 100%),url(backdrop.jpg) center/cover no-repeat}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-top:110px;padding-bottom:80px}
+.eyebrow{font-family:Lato,sans-serif;font-size:13px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-soft)}
+.hero h1{font-size:clamp(64px,10vw,118px);line-height:.95;font-weight:500;margin:14px 0 18px}
+.hero h1 span{color:var(--gold-soft)}
+.hero .sub{font-size:28px;font-style:italic;line-height:1.3;margin-bottom:18px}
+.hero p.lead{font-size:21px;max-width:560px;opacity:.95}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{display:inline-block;font-family:Lato,sans-serif;font-size:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:16px 28px;border-radius:2px;border:2px solid var(--gold);cursor:pointer;transition:all .2s}
+.btn.gold{background:var(--gold);color:var(--ink)}
+.btn.gold:hover{background:var(--gold-soft);border-color:var(--gold-soft)}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn.ghost:hover{border-color:var(--gold-soft);color:var(--gold-soft)}
+.btn.dark{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn.dark:hover{background:#163a66}
+.note{font-family:Lato,sans-serif;font-size:13px;opacity:.8;margin-top:14px;letter-spacing:.3px}
+
+/* 3D book */
+.stage{perspective:1600px;display:flex;justify-content:center}
+.book{position:relative;width:300px;height:388px;transform-style:preserve-3d;transform:rotateY(-28deg) rotateX(4deg);animation:float 7s ease-in-out infinite;transition:transform .6s}
+.book:hover{transform:rotateY(-8deg) rotateX(2deg)}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}
+.book>div{position:absolute;top:0;left:0}
+.front{width:300px;height:388px;background:url(cover.jpg) center/cover;transform:translateZ(14px);box-shadow:inset 4px 0 8px rgba(255,255,255,.25),inset -2px 0 4px rgba(0,0,0,.2);border-radius:0 3px 3px 0}
+.front::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,0) 30%,rgba(0,0,0,0) 70%,rgba(0,0,0,.18) 100%);border-radius:inherit}
+.back{width:300px;height:388px;background:#123a6b;transform:translateZ(-14px) rotateY(180deg)}
+.spine{width:28px;height:388px;background:url(spine.jpg) center/cover,#1a4a7f;transform:rotateY(-90deg) translateZ(14px) translateX(-14px);transform-origin:left}
+.pages{width:28px;height:380px;top:4px!important;left:286px!important;background:repeating-linear-gradient(90deg,#fdfbf5 0 2px,#e9e3d4 2px 3px);transform:rotateY(90deg) translateZ(0) translateX(-14px);transform-origin:left}
+.shadow{position:absolute;bottom:-40px;left:50%;width:300px;height:30px;margin-left:-150px;background:radial-gradient(ellipse at center,rgba(0,0,0,.55),rgba(0,0,0,0) 70%);filter:blur(4px)}
+
+/* sections */
+section{padding:96px 0}
+h2{font-size:clamp(36px,5vw,52px);font-weight:500;line-height:1.15;margin-bottom:18px}
+h2 em{color:var(--gold)}
+.center{text-align:center}
+.kicker{font-family:Lato,sans-serif;font-size:13px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+
+/* quotes */
+.quotes{background:var(--navy);color:#fff}
+.qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:40px}
+blockquote{font-size:25px;font-style:italic;line-height:1.4;border-top:1px solid rgba(242,201,110,.5);padding-top:24px}
+blockquote cite{display:block;margin-top:16px;font-style:normal;font-family:Lato,sans-serif;font-size:13px;letter-spacing:1px;color:var(--gold-soft);line-height:1.5}
+
+/* about */
+.about .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.about ul{list-style:none;margin-top:10px}
+.about li{padding:12px 0 12px 34px;position:relative;border-bottom:1px solid #e2dccd}
+.about li::before{content:"✦";position:absolute;left:4px;color:var(--gold)}
+
+/* ways */
+.ways{background:var(--paper)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
+.card{background:#fff;border:1px solid #e6e0d0;padding:30px 24px;border-radius:4px;display:flex;flex-direction:column}
+.card .num{font-size:44px;color:var(--gold);line-height:1}
+.card h3{font-size:25px;font-weight:600;margin:10px 0 8px;line-height:1.2}
+.card p{font-size:18px;color:#333;flex:1}
+.card .price{font-family:Lato,sans-serif;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--navy);font-weight:700;margin-top:16px}
+
+/* share */
+.share{background:linear-gradient(180deg,rgba(6,18,40,.82),rgba(6,18,40,.88)),url(backdrop.jpg) center/cover;color:#fff}
+.share .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.share img.card-img{width:100%;border-radius:6px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.sharebtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.sharebtns a,.sharebtns button{font-family:Lato,sans-serif;font-size:14px;font-weight:700;padding:12px 18px;border-radius:2px;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.08);color:#fff;text-decoration:none;cursor:pointer}
+.sharebtns a:hover,.sharebtns button:hover{border-color:var(--gold-soft);color:var(--gold-soft)}
+.sharebtns .primary{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+
+/* contact */
+.contact .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.qrbox{background:#fff;border:1px solid #e6e0d0;padding:22px;border-radius:4px;text-align:center;margin-top:28px;max-width:260px}
+.qrbox img{width:180px;height:180px}
+.qrbox p{font-family:Lato,sans-serif;font-size:13px;color:var(--muted);margin-top:8px}
+form{background:#fff;border:1px solid #e6e0d0;border-radius:4px;padding:34px}
+fieldset{border:0;margin-bottom:22px}
+legend,label.lbl{display:block;font-family:Lato,sans-serif;font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--navy);margin-bottom:10px}
+.choices{display:flex;flex-wrap:wrap;gap:10px}
+.choices label{font-family:Lato,sans-serif;font-size:16px;border:1px solid #d9d2c0;padding:10px 16px;border-radius:30px;cursor:pointer;user-select:none}
+.choices input{position:absolute;opacity:0;pointer-events:none}
+.choices input:checked+span{color:var(--ink)}
+.choices label:has(input:checked){background:var(--navy);border-color:var(--navy);color:#fff}
+.choices label:has(input:checked) span{color:#fff}
+input[type=text],input[type=email],select,textarea{width:100%;font-family:Lato,sans-serif;font-size:17px;padding:13px 14px;border:1px solid #d9d2c0;border-radius:3px;background:var(--paper);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+textarea{min-height:150px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.checks label{display:flex;gap:12px;align-items:flex-start;font-family:Lato,sans-serif;font-size:16px;padding:8px 0;cursor:pointer}
+.checks input{width:20px;height:20px;margin-top:2px;accent-color:var(--navy)}
+.checks small{display:block;color:var(--muted);font-size:14px}
+#formMsg{font-family:Lato,sans-serif;font-size:16px;margin-top:16px}
+.hp{position:absolute;left:-9999px}
+
+footer{background:var(--ink);color:#cfd6e0;padding:46px 0;font-family:Lato,sans-serif;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+footer a{color:var(--gold-soft);text-decoration:none}
+
+@media (max-width:900px){
+  nav ul{gap:16px}
+  .hero .wrap,.about .grid,.share .grid,.contact .grid{grid-template-columns:1fr}
+  .stage{order:-1;margin-top:10px}
+  .book{width:220px;height:285px}
+  .front,.back{width:220px;height:285px}
+  .spine{height:285px}
+  .pages{height:277px;left:206px!important}
+  .shadow{width:220px;margin-left:-110px}
+  .qgrid,.cards{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr}
+  section{padding:70px 0}
+}
+@media (max-width:520px){nav ul li:nth-child(1),nav ul li:nth-child(2){display:none}body{font-size:19px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top">10<span>X</span> Giving</a>
+  <ul>
+    <li><a href="#book">The Book</a></li>
+    <li><a href="#ways">Circle</a></li>
+    <li><a href="#share">Share</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">A free book by Dane E. Rose</div>
+      <h1>10<span>X</span> Giving</h1>
+      <div class="sub">Increasing the effect of your nonprofit giving 1,000%</div>
+      <p class="lead">What if every dollar and every hour you give could do ten times more good? Real stories, the seven 10X Questions, AI that returns thousands of hours to the mission, and a scorecard you can use at your next board meeting.</p>
+      <div class="btns">
+        <a class="btn gold" href="10X-Giving.pdf" target="_blank" rel="noopener">Read free</a>
+        <a class="btn ghost" href="10X-Giving.pdf" download>Download PDF</a>
+        <a class="btn ghost" href="#share">Share as a gift</a>
+      </div>
+      <div class="note">No email needed. It's a gift.</div>
+    </div>
+    <div class="stage" aria-label="The 10X Giving book">
+      <div class="book">
+        <div class="back"></div>
+        <div class="pages"></div>
+        <div class="spine"></div>
+        <div class="front" role="img" aria-label="10X Giving cover: sunrise over a lake with ripples spreading"></div>
+      </div>
+      <div class="shadow"></div>
+    </div>
+  </div>
+</header>
+
+<section class="quotes">
+  <div class="wrap">
+    <div class="kicker center">Voices from the book</div>
+    <div class="qgrid">
+      <blockquote>“If McDonald's can do it for hamburgers, why can't we do it for eye care?”
+        <cite>— Dr. Govindappa Venkataswamy, founder of Aravind Eye Care System</cite></blockquote>
+      <blockquote>“It's the little things citizens do. That's what will make the difference. My little thing is planting trees.”
+        <cite>— Wangari Maathai, founder of the Green Belt Movement, Nobel Peace Prize</cite></blockquote>
+      <blockquote>“It is not necessary to change. Survival is not mandatory.”
+        <cite>— W. Edwards Deming, the quality pioneer American industry ignored and Japan embraced</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="book">
+  <div class="wrap grid">
+    <div>
+      <div class="kicker">The book</div>
+      <h2>Most giving is guided by habit. <em>This book asks one question</em> of every gift.</h2>
+      <p>What would it take to make this ten times more effective? 10X Giving answers through real stories: a hospital in India that cut the cost of sight-saving surgery to a fraction, a city that ended veteran homelessness, and a charity that shows donors the exact well their gift funded.</p>
+      <p style="margin-top:16px">Each chapter ends with a workbook, so you finish ready to act.</p>
+    </div>
+    <div>
+      <div class="kicker">Inside</div>
+      <ul>
+        <li>Measuring results per dollar, per hour and per natural resource</li>
+        <li>The seven 10X Questions to ask of any program</li>
+        <li>Cutting administrative cost with AI</li>
+        <li>Staying small on purpose, and when growth is the right design</li>
+        <li>Honoring donors instead of guilt-tripping them</li>
+        <li>Designing a nonprofit that resists its own pitfalls from day one</li>
+        <li>The 10X Scorecard for founders, boards and donors</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="ways" id="ways">
+  <div class="wrap">
+    <div class="kicker center">Four ways to use this book</div>
+    <h2 class="center">Start free. Go as deep as you like.</h2>
+    <div class="cards">
+      <div class="card"><div class="num">1</div><h3>Read it free</h3><p>The full book, the workbook and the 10X Scorecard. Share it with your board, your team and your donors.</p><div class="price">Free</div><a class="btn dark" style="margin-top:14px;text-align:center" href="10X-Giving.pdf" target="_blank" rel="noopener">Read now</a></div>
+      <div class="card"><div class="num">2</div><h3>Use it with AI</h3><p>Give the book to your AI assistant with your budget and programs, and ask for the ten changes that would raise your results per dollar most.</p><div class="price">Free</div></div>
+      <div class="card"><div class="num">3</div><h3>Join the 10X Giving Circle</h3><p>A monthly 90-minute meeting where members present real numbers and learn from each other. Earn the 10X Giving Badge, a public sign of sustained commitment to the efficiency of your nonprofit.</p><div class="price">$150 a month · first meeting free</div><a class="btn dark" style="margin-top:14px;text-align:center" href="#contact" onclick="pick('circle')">Join the Circle</a></div>
+      <div class="card"><div class="num">4</div><h3>Results-based consulting</h3><p>For nonprofits over $1 million. One year at most, paid only from the savings you confirm. No savings, no fee.</p><div class="price">Paid on results</div><a class="btn dark" style="margin-top:14px;text-align:center" href="#contact" onclick="pick('consulting')">Ask about it</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="share" id="share">
+  <div class="wrap grid">
+    <div>
+      <div class="kicker">It's a gift</div>
+      <h2>Share this book with anyone who wants to be more effective at giving.</h2>
+      <p>A board member, a donor, a volunteer, the friend who just started a nonprofit. Send the picture and the link; the book is theirs, free.</p>
+      <div class="sharebtns">
+        <button class="primary" onclick="shareIt()">Share</button>
+        <a id="wa" target="_blank" rel="noopener">WhatsApp</a>
+        <a id="em">Email</a>
+        <a id="li" target="_blank" rel="noopener">LinkedIn</a>
+        <a id="fb" target="_blank" rel="noopener">Facebook</a>
+        <a id="xx" target="_blank" rel="noopener">X</a>
+        <button onclick="copyLink(this)">Copy link</button>
+      </div>
+      <div class="sharebtns">
+        <a href="share-square.jpg" download="10X-Giving-gift.jpg">Download square image</a>
+        <a href="share-wide.jpg" download="10X-Giving-gift-wide.jpg">Download wide image</a>
+      </div>
+    </div>
+    <div><img class="card-img" src="share-square.jpg" alt="A free gift for anyone who wants to give more effectively. Download 10X Giving free."></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <div class="kicker">Get in touch</div>
+      <h2>What's your dream for the way we could help?</h2>
+      <p>Tell us who you are and what you would love to see happen. Sign up for the newsletter, join the Giving Circle, or ask about consulting, all in one place.</p>
+      <div class="qrbox">
+        <img src="qr-contact.png" alt="QR code to this contact form">
+        <p>Scan to open this form on your phone</p>
+      </div>
+    </div>
+    <form id="contactForm">
+      <fieldset>
+        <legend>I am</legend>
+        <div class="choices">
+          <label><input type="radio" name="I am" value="An individual" required><span>An individual</span></label>
+          <label><input type="radio" name="I am" value="A nonprofit"><span>A nonprofit</span></label>
+          <label><input type="radio" name="I am" value="A foundation or philanthropist"><span>A foundation or philanthropist</span></label>
+          <label><input type="radio" name="I am" value="A business or government"><span>A business or government</span></label>
+        </div>
+      </fieldset>
+      <div class="row">
+        <div><label class="lbl" for="name">Name</label><input type="text" id="name" name="Name" required autocomplete="name"></div>
+        <div><label class="lbl" for="email">Email</label><input type="email" id="email" name="email" required autocomplete="email"></div>
+      </div>
+      <div class="row">
+        <div><label class="lbl" for="org">Organization</label><input type="text" id="org" name="Organization" autocomplete="organization"></div>
+        <div><label class="lbl" for="role">Your role</label>
+          <select id="role" name="Role">
+            <option value="">Choose one</option>
+            <option>Founder or executive director</option>
+            <option>Board member</option>
+            <option>Staff</option>
+            <option>Volunteer</option>
+            <option>Donor</option>
+            <option>Foundation staff or advisor</option>
+            <option>Student or researcher</option>
+            <option>Other</option>
+          </select></div>
+      </div>
+      <div class="row">
+        <div><label class="lbl" for="country">Country</label><input type="text" id="country" name="Country" autocomplete="country-name"></div>
+        <div><label class="lbl" for="budget">Annual budget, if a nonprofit</label>
+          <select id="budget" name="Annual budget">
+            <option value="">Choose one</option>
+            <option>Under $50,000</option>
+            <option>$50,000 – $1 million</option>
+            <option>Over $1 million</option>
+          </select></div>
+      </div>
+      <div style="margin-bottom:22px"><label class="lbl" for="dream">What's your dream about the way we could help?</label>
+        <textarea id="dream" name="Dream" placeholder="The change you would love to see, and where you'd like help getting there."></textarea></div>
+      <fieldset class="checks">
+        <legend>Sign me up for</legend>
+        <label><input type="checkbox" name="Newsletter" value="Yes" checked><span>The 10X Giving newsletter<small>Practical ideas and real results, about once a month.</small></span></label>
+        <label><input type="checkbox" id="circle" name="Giving Circle" value="Yes"><span>The 10X Giving Circle<small>$150 a month, cancel anytime. Your first meeting is free.</small></span></label>
+        <label><input type="checkbox" id="consulting" name="Consulting" value="Yes"><span>Results-based consulting<small>For nonprofits over $1 million.</small></span></label>
+      </fieldset>
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+      <button class="btn dark" type="submit">Send</button>
+      <div id="formMsg" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div>© 2026 Dane E. Rose · <a href="https://happinessdata.org" target="_blank" rel="noopener">Happiness Data</a>, a U.S.-based nonprofit</div>
+  <div><a href="10X-Giving.pdf" target="_blank" rel="noopener">Read the book</a> · <a href="#contact">Contact</a></div>
+</div></footer>
+
+<script>
+const URL_SITE = "https://dane-alt.github.io/10x-giving/";
+const FORM_TO  = "dane@happinessdata.org";
+const MSG = "A free gift for anyone who wants to give more effectively: 10X Giving by Dane E. Rose. ";
+const enc = encodeURIComponent;
+document.getElementById('wa').href = "https://wa.me/?text=" + enc(MSG + URL_SITE);
+document.getElementById('em').href = "mailto:?subject=" + enc("A gift: 10X Giving, free") + "&body=" + enc(MSG + "\n\n" + URL_SITE);
+document.getElementById('li').href = "https://www.linkedin.com/sharing/share-offsite/?url=" + enc(URL_SITE);
+document.getElementById('fb').href = "https://www.facebook.com/sharer/sharer.php?u=" + enc(URL_SITE);
+document.getElementById('xx').href = "https://twitter.com/intent/tweet?text=" + enc(MSG) + "&url=" + enc(URL_SITE);
+
+async function shareIt(){
+  try{
+    const blob = await (await fetch('share-square.jpg')).blob();
+    const file = new File([blob],'10X-Giving-gift.jpg',{type:'image/jpeg'});
+    const data = {title:'10X Giving', text:MSG, url:URL_SITE};
+    if (navigator.canShare && navigator.canShare({files:[file]})) { await navigator.share({...data, files:[file]}); return; }
+    if (navigator.share) { await navigator.share(data); return; }
+  }catch(e){ if (e && e.name === 'AbortError') return; }
+  document.getElementById('wa').scrollIntoView({behavior:'smooth',block:'center'});
+}
+function copyLink(b){
+  navigator.clipboard.writeText(URL_SITE).then(()=>{const t=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=t,1800);});
+}
+function pick(id){ const c=document.getElementById(id); if(c) c.checked=true; }
+
+document.getElementById('contactForm').addEventListener('submit', async e=>{
+  e.preventDefault();
+  const f=e.target, msg=document.getElementById('formMsg'), btn=f.querySelector('button[type=submit]');
+  const data=Object.fromEntries(new FormData(f).entries());
+  ['Newsletter','Giving Circle','Consulting'].forEach(k=>{ if(!data[k]) data[k]='No'; });
+  data._subject = "10X Giving: " + (data['I am']||'') + " — " + (data['Name']||'');
+  data._template = "table";
+  data._captcha = "false";
+  btn.disabled=true; msg.textContent="Sending…";
+  try{
+    const r=await fetch("https://formsubmit.co/ajax/"+FORM_TO,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)});
+    const j=await r.json();
+    if(r.ok && String(j.success)==="true"){ msg.style.color="#1d6b3a"; msg.textContent="Thank you. Your message is on its way, and you'll hear back soon."; f.reset(); }
+    else throw new Error(j.message||"Send failed");
+  }catch(err){
+    msg.style.color="#8a1c1c";
+    msg.innerHTML='Something went wrong sending the form. Please email <a href="mailto:'+FORM_TO+'">'+FORM_TO+'</a> instead.';
+  }
+  btn.disabled=false;
+});
+</script>
+</body>
+</html>
